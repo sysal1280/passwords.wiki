@@ -13,3 +13,8 @@ gpg:                using EDDSA key 76E033356866E526C4BEDDC59967A393214F7713
 gpg:                issuer "sysal@tuta.io"
 gpg: Good signature from "sysal1280 (https://github.com/sysal1280/passwords) <sysal@tuta.io>" [ultimate]
 ```
+### **IMPORTANT**
+
+Issuer will be: sysal@tuta.io
+And the following line will be: sysal1280 (https://github.com/sysal1280/passwords) <sysal@tuta.io>
+
